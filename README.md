@@ -28,6 +28,7 @@ To Implement ELLIPTIC CURVE CRYPTOGRAPHY(ECC)
 
 ## Output:
 
+![Program output](images/output.svg)
 
 ## Result:
 The program is executed successfully
